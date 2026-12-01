@@ -3,7 +3,7 @@ stack:
   services:
     web:
       image:
-        tag: sha-9145c1a
+        tag: sha-9a936bf
       autoscaling:
         enabled: true
         minReplicas: 2
